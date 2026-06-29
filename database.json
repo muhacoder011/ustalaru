@@ -1,0 +1,27 @@
+{
+  "users": {
+    "admin_id": {
+      "id": "admin_id",
+      "firstName": "Admin",
+      "lastName": "UstalarUZ",
+      "phone": "+998 90 999 99 99",
+      "role": "admin",
+      "status": "active",
+      "createdAt": "2026-06-29T10:26:04.245Z"
+    },
+    "user_9pznn4gni": {
+      "id": "user_9pznn4gni",
+      "firstName": "Biloliddin",
+      "lastName": "Akramov",
+      "phone": "+998 906301264",
+      "password": "1111",
+      "role": "customer",
+      "status": "active",
+      "createdAt": "2026-06-29T10:40:00.162Z"
+    }
+  },
+  "masters": {},
+  "orders": {},
+  "chats": [],
+  "announcements": []
+}
